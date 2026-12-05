@@ -1,0 +1,10 @@
+{
+  "name": "xiuai-vercel-ai-sdk-example",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/anthropic": "^2.0.0",
+    "@ai-sdk/openai": "^2.0.0",
+    "ai": "^5.0.0"
+  }
+}

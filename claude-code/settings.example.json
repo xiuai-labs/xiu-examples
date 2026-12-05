@@ -1,0 +1,6 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://router-api.xiu.ai",
+    "ANTHROPIC_AUTH_TOKEN": "__YOUR_XIUAI_API_KEY__"
+  }
+}

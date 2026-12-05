@@ -1,0 +1,8 @@
+model_provider = "xiuai"
+model = "gpt-5.4"
+
+[model_providers.xiuai]
+name = "XiuAI"
+base_url = "https://router-api.xiu.ai/v1"
+env_key = "XIUAI_API_KEY"
+wire_api = "responses"

@@ -1,0 +1,6 @@
+{
+  "apiProvider": "openai",
+  "openAiBaseUrl": "https://router-api.xiu.ai/v1",
+  "openAiApiKey": "__YOUR_XIUAI_API_KEY__",
+  "openAiModelId": "claude-sonnet-4-6"
+}

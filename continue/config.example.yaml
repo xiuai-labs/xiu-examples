@@ -1,0 +1,23 @@
+name: XiuAI Starter
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Claude Sonnet 4.6 (XiuAI)
+    provider: anthropic
+    model: claude-sonnet-4-6
+    apiBase: https://router-api.xiu.ai/v1
+    apiKey: __YOUR_XIUAI_API_KEY__
+    roles:
+      - chat
+      - edit
+      - apply
+
+  - name: GPT-6 Sol (XiuAI)
+    provider: openai
+    model: gpt-6-sol
+    apiBase: https://router-api.xiu.ai/v1
+    apiKey: __YOUR_XIUAI_API_KEY__
+    roles:
+      - chat
+      - edit
