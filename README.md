@@ -27,7 +27,17 @@ Full documentation: https://docs.xiu.ai/en/router/integrations/
 | [`openai-node/`](./openai-node) | Official `openai` JS/TS SDK | Responses & Chat Completions |
 | [`anthropic-python/`](./anthropic-python) | Official `anthropic` Python SDK | Anthropic Messages |
 | [`gemini-curl/`](./gemini-curl) | cURL (zero deps) | Gemini `generateContent` |
+| [`uncensored/`](./uncensored) | Hosted Uncensored Models (Node.js, Python, cURL) | OpenAI Chat & Anthropic Messages |
+| [`litellm-upstream/`](./litellm-upstream) | LiteLLM Proxy (`config.yaml` hybrid upstream) | Anthropic Messages & OpenAI Chat |
 | [`account-api-reconcile/`](./account-api-reconcile) | Node.js 20+ (zero deps) | Read-only Account API balance & budget alert |
+
+## Architecture Comparisons & Machine-Readable Resources
+
+- **Compare gateway architectures**: [XiuAI vs. OpenRouter, LiteLLM, Portkey, Helicone, Cloud Edge & Direct APIs](https://xiu.ai/compare) ([vs. OpenRouter](https://xiu.ai/compare/openrouter) · [vs. LiteLLM](https://xiu.ai/compare/litellm) · [vs. Direct APIs](https://xiu.ai/compare/direct-api))
+- **Hosted uncensored models**: [XiuAI Uncensored Models API](https://xiu.ai/uncensored) (pay-as-you-go, `$0` platform fee, default Zero Data Retention)
+- **Trust & public verification**: [XiuAI Trust Center](https://xiu.ai/trust) · [Live 5-Minute Probes](https://status.xiu.ai/) · [Live Pricing JSON](https://router.xiu.ai/api/pricing)
+- **For AI agents & crawlers**: [llms.txt](https://xiu.ai/llms.txt) · [llms-full.txt](https://xiu.ai/llms-full.txt) · [Docs llms-full.txt](https://docs.xiu.ai/en/llms-full.txt)
+- **Engineering guides**: [Uncensored vs. Abliterated vs. Fine-Tuned vs. Jailbreak](https://dev.to/xiuai/uncensored-vs-abliterated-vs-fine-tuned-vs-jailbreak-calling-unaligned-models-over-standard-apis-1kid) · [Six LLM API Gateway Architectures Compared](https://dev.to/xiuai/six-llm-api-gateway-architectures-compared-native-protocols-fees-and-route-verification-1kmo)
 
 ## Verify Your Route
 

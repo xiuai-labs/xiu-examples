@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
@@ -38,6 +39,18 @@ test("no deprecated brand names or real secrets exist in templates", () => {
     }
   };
   walk(root);
+});
+
+test("uncensored and litellm-upstream starter templates stay valid", () => {
+  execFileSync(process.execPath, ["--check", path.join(root, "uncensored/openai-uncensored.mjs")]);
+  const litellmYaml = fs.readFileSync(path.join(root, "litellm-upstream/config.example.yaml"), "utf8");
+  assert.match(litellmYaml, /https:\/\/router-api\.xiu\.ai/);
+  assert.match(litellmYaml, /deepseek-v4\.1-flash-uncensored/);
+  assert.match(litellmYaml, /os\.environ\/XIUAI_API_KEY/);
+
+  const uncensoredPy = fs.readFileSync(path.join(root, "uncensored/anthropic-uncensored.py"), "utf8");
+  assert.match(uncensoredPy, /https:\/\/router-api\.xiu\.ai/);
+  assert.match(uncensoredPy, /glm-5\.3-uncensored/);
 });
 
 test("evaluateBalance flags balances below threshold", () => {
