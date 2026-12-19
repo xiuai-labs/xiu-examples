@@ -30,11 +30,11 @@ XIUAI_API_KEY="YOUR_API_KEY" python3 uncensored/anthropic-uncensored.py
 
 ## Verify the Live Route
 
-Before using any hosted endpoint in red-teaming, guardrail evaluation, or sensitive-text pipelines, verify protocol routing, returned model ID consistency, usage accounting, and marker pass-through with [`xiuai-labs/api-route-check`](https://github.com/xiuai-labs/api-route-check):
+Before using any hosted endpoint in red-teaming, guardrail evaluation, or sensitive-text pipelines, verify protocol routing, returned model ID consistency, usage accounting, and model fingerprints with [`xiuai-labs/api-verify`](https://github.com/xiuai-labs/api-verify) (or run it directly in your browser at [`xiu.ai/verify`](https://xiu.ai/verify)):
 
 ```bash
-XIUAI_API_KEY="YOUR_API_KEY" node src/cli.mjs \
+XIUAI_API_KEY="YOUR_API_KEY" npx -y github:xiuai-labs/api-verify \
   --protocol openai-chat \
-  --base-url https://router-api.xiu.ai/v1 \
+  --base-url https://router-api.xiu.ai \
   --model deepseek-v4.1-flash-uncensored
 ```

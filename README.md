@@ -41,7 +41,7 @@ Full documentation: https://docs.xiu.ai/en/router/integrations/
 
 ## Verify Your Route
 
-Want to verify protocol routing, returned model IDs, usage fields, and zero system-prompt injection against any endpoint? Use our standalone open-source checker: **[`xiuai-labs/api-route-check`](https://github.com/xiuai-labs/api-route-check)**.
+Want to verify native protocol routing, encrypted thinking signatures, tokenizer accounting, model fingerprints, and flagship reasoning against any endpoint? Use our standalone open-source checker **[`xiuai-labs/api-verify`](https://github.com/xiuai-labs/api-verify)** or run it directly in your browser at **[`xiu.ai/verify`](https://xiu.ai/verify)**.
 
 ## Desktop One-Click Setup
 
